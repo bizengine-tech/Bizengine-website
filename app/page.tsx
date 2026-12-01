@@ -28,12 +28,12 @@ import { PortfolioShowcase } from '../components/portfolio-showcase'
 import { feedbackUrl, mapEmbedUrl, mapUrl, whatsappUrl } from '../lib/contact'
 
 const services = [
+  { icon: BriefcaseBusiness, title: 'Business Consulting', slug: 'business-consultation', text: 'Practical guidance for growth strategies, business planning, and operations.', featured: true },
   { icon: Monitor, title: 'Website Development', slug: 'website-development', text: 'Business, e-commerce, and custom websites with ongoing support.', featured: true },
   { icon: Layers3, title: 'Complete Business Solutions', slug: 'complete-business-solutions', text: 'One place for all your online business and branding needs.' },
   { icon: Users, title: 'B2B Business Setup', slug: 'b2b-business-setup', text: 'IndiaMART and other B2B platform account setup & management.' },
   { icon: Megaphone, title: 'Digital Marketing', slug: 'digital-marketing', text: 'Grow your business through social media and online marketing.' },
   { icon: MessageCircle, title: 'Social Media Management', slug: 'social-media-management', text: 'Professional management of Facebook, Instagram and other platforms.' },
-  { icon: BriefcaseBusiness, title: 'Business Consulting', slug: 'business-consultation', text: 'Practical guidance for growth strategies, business planning, and operations.', featured: true },
 ]
 
 const consultingServices = [
