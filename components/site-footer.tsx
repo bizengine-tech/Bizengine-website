@@ -41,8 +41,8 @@ export function SiteFooter() {
           </div>
           <div className="footer-contact">
             <h3>Talk to our team</h3>
-            <a href="tel:+917895230520"><Phone size={16} /> +91 78952 30520</a>
-            <a href="mailto:hello@bizengine.in"><Mail size={16} /> hello@bizengine.in</a>
+            <a href="tel:+918938855925"><Phone size={16} /> +91 89388 55925</a>
+            <a href="mailto:bizengine10@gmail.com"><Mail size={16} /> bizengine10@gmail.com</a>
             <a href={mapUrl} target="_blank" rel="noopener noreferrer"><MapPin size={16} /> Find us in Meerut</a>
           </div>
         </div>

@@ -26,7 +26,7 @@ export function InquiryForm() {
       `Project details: ${formData.get('details')}`,
     ].join('\n')
 
-    window.open(`https://wa.me/917895230520?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer')
+    window.open(`https://wa.me/918938855925?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer')
   }
 
   return (
