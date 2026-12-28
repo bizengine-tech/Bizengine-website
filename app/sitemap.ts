@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next'
 import { serviceList } from '../lib/services'
 
 const baseUrl = (
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://bizengine-phi.vercel.app'
+ process.env.NEXT_PUBLIC_SITE_URL || 'https://bizengine.in'
 ).replace(/\/$/, '')
 
 export default function sitemap(): MetadataRoute.Sitemap {
