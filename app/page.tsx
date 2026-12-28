@@ -1,5 +1,4 @@
 
-
 import type { Metadata } from 'next'
 
 import {
@@ -30,19 +29,25 @@ import { SiteFooter } from '../components/site-footer'
 import { PortfolioShowcase } from '../components/portfolio-showcase'
 import { feedbackUrl, mapEmbedUrl, mapUrl, whatsappUrl } from '../lib/contact'
 
+const SITE_URL = 'https://www.bizengine.in'
+const BUSINESS_LOGO = `${SITE_URL}/BZ%20Logo.png`
+
 export const metadata: Metadata = {
-  title: 'Digital Marketing Agency in Meerut | Bizengine',
+  title: {
+    absolute: 'Digital Marketing Agency in Meerut | Bizengine',
+  },
 
   description:
-    'Bizengine helps businesses grow with digital marketing, website designing, social media management, e-commerce setup, B2B solutions and business consulting in Meerut, India.',
+    'Looking for a digital marketing agency in Meerut? Bizengine offers digital marketing, website designing, social media management, e-commerce setup, B2B solutions and business consulting.',
 
   alternates: {
-    canonical: 'https://www.bizengine.in/',
+    canonical: SITE_URL,
   },
 
   keywords: [
     'Digital Marketing Agency in Meerut',
     'Website Designing Company in Meerut',
+    'Website Development in Meerut',
     'Social Media Management Meerut',
     'E-commerce Services in Meerut',
     'Business Consulting Meerut',
@@ -53,32 +58,51 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Digital Marketing Agency in Meerut | Bizengine',
     description:
-      'Grow your business online with Bizengine. Explore digital marketing, website designing, social media management and e-commerce solutions.',
-    url: 'https://www.bizengine.in/',
+      'Grow your business online with Bizengine. Get digital marketing, website designing, social media management, e-commerce setup and B2B business solutions.',
+    url: SITE_URL,
     siteName: 'Bizengine',
     locale: 'en_IN',
     type: 'website',
+    images: [
+      {
+        url: BUSINESS_LOGO,
+        alt: 'Bizengine - Complete Online Business Solutions',
+      },
+    ],
   },
 
   twitter: {
     card: 'summary_large_image',
     title: 'Digital Marketing Agency in Meerut | Bizengine',
     description:
-      'Complete online business solutions including digital marketing, website designing and e-commerce services.',
+      'Digital marketing, website designing, social media management and e-commerce solutions for growing businesses in Meerut.',
+    images: [BUSINESS_LOGO],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
   },
 }
 
 const businessSchema = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
-  '@id': 'https://www.bizengine.in/#business',
+  '@id': `${SITE_URL}/#business`,
   name: 'Bizengine',
-  url: 'https://www.bizengine.in/',
+  url: SITE_URL,
   telephone: '+918938855925',
-  image: 'https://www.bizengine.in/BZ%20Logo.png',
-  logo: 'https://www.bizengine.in/BZ%20Logo.png',
+  image: BUSINESS_LOGO,
+  logo: BUSINESS_LOGO,
   description:
-    'Digital marketing, website designing, social media management, e-commerce setup and business consulting services.',
+    'Bizengine is a Meerut-based digital business solutions provider offering digital marketing, website designing, social media management, e-commerce setup, B2B business solutions and business consulting.',
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Grand Square',
@@ -90,6 +114,21 @@ const businessSchema = {
   areaServed: {
     '@type': 'City',
     name: 'Meerut',
+  },
+  serviceType: [
+    'Digital Marketing',
+    'Website Designing and Development',
+    'Social Media Management',
+    'E-commerce Setup',
+    'B2B Business Setup',
+    'Business Consulting',
+  ],
+  contactPoint: {
+    '@type': 'ContactPoint',
+    telephone: '+918938855925',
+    contactType: 'customer service',
+    areaServed: 'IN',
+    availableLanguage: ['English', 'Hindi'],
   },
   priceRange: 'Contact for pricing',
 }
@@ -232,15 +271,16 @@ export default function Page() {
             </div>
 
             <h1>
-              Build a business
+              Digital marketing &amp; online business solutions
               <br />
-              <em>that moves</em> forward.
+              <em>in Meerut.</em>
             </h1>
 
             <p className="hero-text">
-              We help startups, entrepreneurs and growing businesses build
-              their digital presence, reach the right customers and scale
-              with confidence.
+              Bizengine helps startups, entrepreneurs and growing businesses
+              build a strong digital presence with digital marketing, website
+              designing, social media management, e-commerce setup and B2B
+              business solutions.
             </p>
 
             <div className="hero-actions">
@@ -274,7 +314,9 @@ export default function Page() {
 
       <section className="trust-strip">
         <div className="container trust-inner">
-          <span>Everything you need to build a stronger business online</span>
+          <span>
+            Everything you need to build a stronger business online
+          </span>
           <div className="trust-items">
             <b>Websites</b>
             <b>Marketing</b>
@@ -287,7 +329,7 @@ export default function Page() {
       <section className="section about" id="about">
         <div className="container about-grid">
           <div>
-            <div className="section-kicker">Why BizEngine</div>
+            <div className="section-kicker">Why Bizengine</div>
             <h2>
               Smart solutions for <span>ambitious businesses.</span>
             </h2>
@@ -295,8 +337,9 @@ export default function Page() {
 
           <div>
             <p className="lead">
-              BizEngine helps startups, entrepreneurs and businesses establish
-              a powerful online presence through strategy, technology and
+              Bizengine is a business solutions company in Meerut helping
+              startups, entrepreneurs and growing businesses establish a
+              powerful online presence through strategy, technology and
               hands-on execution.
             </p>
             <a className="text-link" href="#services">
@@ -330,8 +373,9 @@ export default function Page() {
               </h2>
             </div>
             <p>
-              From your first idea to your next milestone, we bring the
-              expertise and execution to help you grow online.
+              Explore digital marketing, website development, social media
+              management, e-commerce and B2B business setup services designed
+              to help your business grow online.
             </p>
           </div>
 
@@ -391,7 +435,7 @@ export default function Page() {
         <div className="container">
           <div className="reviews-heading">
             <div>
-              <div className="section-kicker">Reviews & testimonials</div>
+              <div className="section-kicker">Reviews &amp; testimonials</div>
               <h2>
                 Trust should be earned,
                 <br />
@@ -400,7 +444,7 @@ export default function Page() {
             </div>
             <p>
               We only publish genuine client feedback with permission. If
-              you&apos;ve worked with BizEngine, your honest experience can
+              you&apos;ve worked with Bizengine, your honest experience can
               help another business make a confident choice.
             </p>
           </div>
@@ -477,23 +521,23 @@ export default function Page() {
       <section className="location-section" id="location">
         <div className="container location-panel">
           <div className="location-copy">
-            <span className="section-kicker">Visit BizEngine</span>
+            <span className="section-kicker">Visit Bizengine</span>
             <h2>
               Rooted in Meerut.
               <br />
               <span>Ready to go further.</span>
             </h2>
             <p>
-              Find us at Grand Square, Meerut. Drop by or get in touch before
-              your visit—we&apos;ll be happy to talk through your business
-              goals.
+              Visit Bizengine at Grand Square, Meerut, Uttar Pradesh. Get in
+              touch before your visit—we&apos;ll be happy to talk through your
+              business goals.
             </p>
 
             <div className="location-address">
               <MapPin size={19} />
               <div>
-                <strong>BizEngine</strong>
-                <span>Grand Square, Meerut, Uttar Pradesh, India</span>
+                <strong>Bizengine</strong>
+                <span>Grand Square, Meerut, Uttar Pradesh, India - 250001</span>
               </div>
             </div>
 
@@ -509,7 +553,7 @@ export default function Page() {
 
           <div className="location-map">
             <iframe
-              title="Map showing Grand Square in Meerut"
+              title="Map showing Bizengine at Grand Square in Meerut"
               src={mapEmbedUrl}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
@@ -532,3 +576,4 @@ export default function Page() {
     </main>
   )
 }
+
