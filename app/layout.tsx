@@ -1,4 +1,5 @@
 
+
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
@@ -14,15 +15,11 @@ export const metadata: Metadata = {
   description:
     'Bizengine helps businesses grow online with digital marketing, social media management, website designing, e-commerce setup and training in Meerut.',
 
-  alternates: {
-    canonical: '/',
-  },
-
   openGraph: {
     title: 'Bizengine | Complete Online Business Solutions',
     description:
       'Grow your business online with Bizengine. Digital marketing, website designing, social media management and e-commerce solutions in Meerut.',
-    url: 'https://bizengine.in',
+    url: 'https://www.bizengine.in',
     siteName: 'Bizengine',
     locale: 'en_IN',
     type: 'website',
