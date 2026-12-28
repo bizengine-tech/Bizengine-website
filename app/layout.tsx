@@ -7,19 +7,21 @@ import './globals.css'
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.bizengine.in'),
 
+  applicationName: 'Bizengine',
+
   title: {
-    default: 'Bizengine | Digital Marketing & Online Business Solutions in Meerut',
+    default: 'Digital Marketing Agency in Meerut | Bizengine',
     template: '%s | Bizengine',
   },
 
   description:
-    'Bizengine helps businesses grow online with digital marketing, social media management, website designing, e-commerce setup and training in Meerut.',
+    'Looking for a digital marketing agency in Meerut? Bizengine offers digital marketing, website development, social media management, e-commerce setup and business solutions.',
 
   openGraph: {
-    title: 'Bizengine | Complete Online Business Solutions',
+    title: 'Bizengine | Digital Marketing & Business Solutions in Meerut',
     description:
-      'Grow your business online with Bizengine. Digital marketing, website designing, social media management and e-commerce solutions in Meerut.',
-    url: 'https://www.bizengine.in',
+      'Grow your business with Bizengine. Get digital marketing, website development, social media management and e-commerce solutions in Meerut.',
+    url: 'https://www.bizengine.in/',
     siteName: 'Bizengine',
     locale: 'en_IN',
     type: 'website',
@@ -27,17 +29,34 @@ export const metadata: Metadata = {
 
   twitter: {
     card: 'summary_large_image',
-    title: 'Bizengine | Complete Online Business Solutions',
+    title: 'Bizengine | Digital Marketing Agency in Meerut',
     description:
-      'Digital marketing, website designing and e-commerce solutions for growing businesses.',
+      'Digital marketing, website development, social media management and e-commerce solutions for growing businesses.',
   },
 
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
   },
 
-  generator: 'Next.js',
+  authors: [
+    {
+      name: 'Bizengine',
+      url: 'https://www.bizengine.in',
+    },
+  ],
+
+  creator: 'Bizengine',
+  publisher: 'Bizengine',
+
+  category: 'Business Services',
 
   icons: {
     icon: [
@@ -70,4 +89,5 @@ export default function RootLayout({
     </html>
   )
 }
+
 
