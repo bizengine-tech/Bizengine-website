@@ -1,4 +1,5 @@
 
+
 import type { Metadata } from 'next'
 
 import {
@@ -70,8 +71,12 @@ export const metadata: Metadata = {
 const businessSchema = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
+  '@id': 'https://www.bizengine.in/#business',
   name: 'Bizengine',
   url: 'https://www.bizengine.in/',
+  telephone: '+918938855925',
+  image: 'https://www.bizengine.in/BZ%20Logo.png',
+  logo: 'https://www.bizengine.in/BZ%20Logo.png',
   description:
     'Digital marketing, website designing, social media management, e-commerce setup and business consulting services.',
   address: {
@@ -79,6 +84,7 @@ const businessSchema = {
     streetAddress: 'Grand Square',
     addressLocality: 'Meerut',
     addressRegion: 'Uttar Pradesh',
+    postalCode: '250001',
     addressCountry: 'IN',
   },
   areaServed: {
