@@ -1,4 +1,5 @@
 
+
 import type { MetadataRoute } from 'next'
 
 export default function robots(): MetadataRoute.Robots {
@@ -7,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://bizengine.in/sitemap.xml',
-    host: 'https://bizengine.in',
+    sitemap: 'https://www.bizengine.in/sitemap.xml',
+    host: 'https://www.bizengine.in',
   }
 }
