@@ -1,4 +1,4 @@
-'use client'
+import type { Metadata } from 'next'
 
 import {
   ArrowRight,
@@ -26,6 +26,27 @@ import { InquiryForm } from '../components/inquiry-form'
 import { SiteFooter } from '../components/site-footer'
 import { PortfolioShowcase } from '../components/portfolio-showcase'
 import { feedbackUrl, mapEmbedUrl, mapUrl, whatsappUrl } from '../lib/contact'
+
+
+export const metadata: Metadata = {
+  title: 'Digital Marketing Agency in Meerut',
+  description:
+    'Bizengine offers digital marketing, website designing, social media management, e-commerce solutions and business consulting services in Meerut. Grow your business online with us.',
+
+  alternates: {
+    canonical: 'https://www.bizengine.in/',
+  },
+
+  openGraph: {
+    title: 'Digital Marketing Agency in Meerut | Bizengine',
+    description:
+      'Grow your business with digital marketing, website designing, social media management and e-commerce solutions by Bizengine.',
+    url: 'https://www.bizengine.in/',
+    siteName: 'Bizengine',
+    locale: 'en_IN',
+    type: 'website',
+  },
+}
 
 const services = [
   { icon: BriefcaseBusiness, title: 'Business Consulting', slug: 'business-consultation', text: 'Practical guidance for growth strategies, business planning, and operations.', featured: true },
