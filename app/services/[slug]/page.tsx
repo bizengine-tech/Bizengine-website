@@ -190,7 +190,7 @@ export default async function ServiceDetailPage({
 
             <h1>
               {service.title}
-              <em> built around your goals.</em>
+              <em> in Meerut, built around your goals.</em>
             </h1>
 
             <p>{service.overview}</p>
