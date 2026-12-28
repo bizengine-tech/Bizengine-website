@@ -4,7 +4,7 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://bizengine.in'),
+  metadataBase: new URL('https://www.bizengine.in'),
 
   title: {
     default: 'Bizengine | Digital Marketing & Online Business Solutions in Meerut',
