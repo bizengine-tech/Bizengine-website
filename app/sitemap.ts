@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next'
 import { serviceList } from '../lib/services'
 
 const baseUrl = (
- process.env.NEXT_PUBLIC_SITE_URL || 'https://bizengine.in'
+ process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bizengine.in'
 ).replace(/\/$/, '')
 
 export default function sitemap(): MetadataRoute.Sitemap {
