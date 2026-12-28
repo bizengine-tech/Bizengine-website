@@ -21,13 +21,13 @@ export function SiteHeader() {
       <nav className="nav container" aria-label="Main navigation">
         <a className="brand" href="/" aria-label="Bizengine home">
           <Image
-            src="/BZ%20Logo.png"
-            alt="Bizengine - Digital Marketing and Business Solutions"
-            width={1536}
-            height={1024}
-            priority
-            fetchPriority="high"
-          />
+  src="/bizengine-logo-optimized.webp"
+  alt="Bizengine - Complete Online Business Solutions"
+  width={512}
+  height={341}
+  priority
+  fetchPriority="high"
+/>
         </a>
 
         <button
