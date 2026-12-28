@@ -1,3 +1,4 @@
+
 'use client'
 
 import { useState } from 'react'
@@ -19,8 +20,16 @@ export function SiteHeader() {
     <header className="site-header">
       <nav className="nav container" aria-label="Main navigation">
         <a className="brand" href="/" aria-label="Bizengine home">
-          <Image src="/BZ%20Logo.png" alt="BizEngine logo" width={1536} height={1024} priority />
+          <Image
+            src="/BZ%20Logo.png"
+            alt="Bizengine - Digital Marketing and Business Solutions"
+            width={1536}
+            height={1024}
+            priority
+            fetchPriority="high"
+          />
         </a>
+
         <button
           className="menu-toggle"
           onClick={() => setMenuOpen(!menuOpen)}
@@ -29,8 +38,10 @@ export function SiteHeader() {
         >
           {menuOpen ? <X /> : <Menu />}
         </button>
+
         <div className={`nav-links ${menuOpen ? 'is-open' : ''}`}>
           <a href="/" onClick={closeMenu}>Home</a>
+
           <div
             className={`nav-dropdown ${servicesOpen ? 'is-open' : ''}`}
             onMouseEnter={() => setServicesOpen(true)}
@@ -44,17 +55,25 @@ export function SiteHeader() {
             >
               Services <ChevronDown size={15} />
             </button>
+
             <div className="service-menu">
               {serviceList.map(({ slug, title, shortDescription }) => (
-                <a className="service-menu-link" href={`/services/${slug}`} key={slug} onClick={closeMenu}>
+                <a
+                  className="service-menu-link"
+                  href={`/services/${slug}`}
+                  key={slug}
+                  onClick={closeMenu}
+                >
                   <span>{title}</span>
                   <small>{shortDescription}</small>
                 </a>
               ))}
             </div>
           </div>
+
           <a href="/about" onClick={closeMenu}>About Us</a>
           <a href="/contact" onClick={closeMenu}>Contact</a>
+
           <a
             className="nav-cta"
             href={whatsappUrl}
