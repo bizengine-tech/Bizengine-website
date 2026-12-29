@@ -1,3 +1,4 @@
+
 import type { Metadata } from 'next'
 
 import {
@@ -39,14 +40,14 @@ export const metadata: Metadata = {
   ],
 
   alternates: {
-    canonical: ${SITE_URL}/about,
+    canonical: `${SITE_URL}/about`,
   },
 
   openGraph: {
     title: 'About Bizengine | Digital Business Solutions in Meerut',
     description:
       'Meet the Bizengine team and learn how we help businesses grow with digital marketing, website development and online business solutions.',
-    url: ${SITE_URL}/about,
+    url: `${SITE_URL}/about`,
     siteName: 'Bizengine',
     locale: 'en_IN',
     type: 'website',
@@ -299,7 +300,7 @@ export default function AboutPage() {
                       <Image
                         className="about-founder-photo"
                         src={image}
-                        alt={${name}, co-founder of BizEngine}
+                        alt={`${name}, co-founder of BizEngine`}
                         width={600}
                         height={720}
                       />
@@ -451,3 +452,4 @@ export default function AboutPage() {
     </main>
   )
 }
+
